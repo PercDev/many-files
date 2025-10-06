@@ -1,0 +1,8 @@
+{
+  "name": "Student Management System",
+  "version": "1.0.0",
+  "description": "A simple student management system",
+  "mail": {
+    "password": "student_password"
+  }
+}

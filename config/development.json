@@ -1,0 +1,7 @@
+{
+  "name": "Student Management System",
+  "version": "1.0.0",
+  "mail": {
+    "server": "development-environment-mail-server"
+  }
+}
